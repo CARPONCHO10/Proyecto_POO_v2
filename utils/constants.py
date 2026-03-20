@@ -1,0 +1,3 @@
+ARCHIVO_DATOS = "data/academico.db"  
+NOTA_MINIMA_APROBACION = 7.0
+PERIODO = ("2026", "A")
